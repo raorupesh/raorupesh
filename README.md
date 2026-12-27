@@ -1,130 +1,57 @@
 <h1 align="center">Rupeshwar Rao</h1>
-
 <p align="center">
-  <strong>Software Engineer</strong> · 3+ Years Experience · Open to Full-Time Roles in the USA
+  <strong>Software Engineer · Backend systems, observability and developer tools</strong><br>
+  3+ years of experience · Open to full-time roles in the United States
+</p>
+<p align="center">
+  <a href="https://rupeshwar.com"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://rupeshwar.com/Rupeshwar-Rao-Resume.pdf"><strong>Résumé</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/raorupeshwar">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:rupesh.inquiries@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="mailto:rupesh.inquiries@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/raorupeshwar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/raorupesh"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white"/></a>
-</p>
+At **ZS Associates**, I built microservices supporting **500,000+ daily transactions** and reduced API latency by **40%**. At **Seattle University Events**, I built dashboards that saved the team **6+ hours of manual reporting each week**.
 
----
+My favorite engineering problems start with a failure. What happens when a trace backend slows down, a checkout request arrives twice, or one failing service sets off alarms across an entire system?
 
-## Hi, I'm Rupesh 👋
+## Featured systems
 
-Most engineers use AI APIs. I fine-tune them.
+### [Tollgate](https://github.com/raorupesh/tollgate) · What should survive a traffic spike?
 
-I build full-stack systems end-to-end from a custom emotional-classification model on Azure OpenAI
-to the Angular frontend that makes non-deterministic output feel reliable to a real user.
-Three plus years of production backend experience. Open to SDE and cloud roles in the USA.
+I built a Go gateway that receives OpenTelemetry traces over gRPC and HTTP. When the destination slows down, a bounded queue limits memory use and the gateway signals senders to back off. It redacts sensitive fields and keeps slow and failed traces while sampling routine traffic.
 
----
+**[Watch the 90-second demo](https://rupeshwar.com/tollgate/)** · [Read the engineering case study](https://github.com/raorupesh/tollgate/blob/main/portfolio/Tollgate-Case-Study.md)
 
-## Tech stack
+### [Dropline](https://github.com/raorupesh/Dropline) · Can a retry settle the same order twice?
 
-| | |
-|---|---|
-| **Languages** | C#, TypeScript, JavaScript, Python, C++20, Dart |
-| **Backend** | .NET, Node.js, Express.js, FastAPI, REST APIs, Microservices |
-| **Frontend** | Angular, Next.js, React, D3.js, TailwindCSS |
-| **Databases** | PostgreSQL, MongoDB, MySQL, SQLite |
-| **Cloud & DevOps** | AWS, Azure App Service, Azure AD, Docker, CI/CD |
-| **Auth & APIs** | JWT, OAuth 2.0, Google SSO, Swagger/OpenAPI |
-| **AI/ML & Data** | OpenAI Azure (fine-tuned), Gemini API, scikit-learn, statsmodels, pandas, networkx |
-| **Testing & Quality** | GoogleTest, pytest, Mocha/Chai, ASan/UBSan, static analysis |
+I built a flash sale simulator with .NET 10, PostgreSQL and Redis. I tested duplicate settlement, queue ordering and recovery after a worker stops. When a shopper delegates a purchase to an AI agent, the server checks spending limits and approval rules before allowing checkout.
 
----
+[Explore the storefront](https://github.com/raorupesh/Dropline/blob/main/docs/STOREFRONT.md) · [Review recovery drills](https://github.com/raorupesh/Dropline/blob/main/docs/RESILIENCE.md) · [See the agent security tests](https://github.com/raorupesh/Dropline/blob/main/docs/THREAT_MODEL.md)
 
-## Projects
+### [Causeway](https://github.com/raorupesh/Causeway) · Which service should I investigate first?
 
-<sub>Newest first.</sub>
+Causeway turns OpenTelemetry traces into timelines of latency, errors and throughput. I used Granger causality to rank likely starting points for an incident and built a React and D3 dashboard to replay how failures spread.
 
-### 🔍 CodeScope: Code Search Server in C++
-<sub>Nov 2026</sub>
+[Watch an incident replay](https://github.com/raorupesh/Causeway/blob/main/docs/screens/replay.gif) · [Explore the scoring model](https://github.com/raorupesh/Causeway/blob/main/ARCHITECTURE.md)
 
-Indexes source trees with a trigram inverted index, intersects posting lists shortest-first, and verifies
-matches with Boyer-Moore-Horspool. Served over a JSON REST API and a web UI, fed by incremental ingestion
-(change detection, crash-safe on-disk index, snapshot swaps). 79 GoogleTest tests, CI on gcc/clang/MSVC with ASan/UBSan.
+## Developer tools and web engineering
 
-`C++20` `CMake` `Inverted index` `REST API` `GoogleTest` `Docker`
-[GitHub →](https://github.com/raorupesh/CodeScope)
+* **[CodeScope](https://github.com/raorupesh/CodeScope) · C++20**: I built a trigram index to narrow searches before checking exact matches. The server reindexes changed files and lets you jump from a search result to a C or C++ definition.
+* **[PyAudit](https://github.com/raorupesh/PyAudit) · Python**: One scan combines complexity, static analysis, dead code, security, dependencies and coverage into a [prioritized report](https://github.com/raorupesh/PyAudit/blob/main/docs/images/screenshots/html-report.png). Run it in a terminal or browser.
+* **[Portfolio](https://github.com/raorupesh/Portfolio) · React and TypeScript**: I built [rupeshwar.com](https://rupeshwar.com) with lazy loading, self-hosted fonts, keyboard navigation and reduced motion support. It runs on Cloudflare Pages.
 
----
+<details>
+<summary><strong>More projects in applied AI, security and mobile development</strong></summary>
 
-### 🕸️ Causeway: Root-Cause Analysis for Distributed Systems
-<sub>Sep 2026</sub>
+* [EchoJournal](https://github.com/raorupesh/EchoJournal-Mood-Booster): Mood tracking with a fine-tuned Azure OpenAI classifier and an Angular interface.
+* [Remorph](https://github.com/raorupesh/Remorph): AI refactoring CLI with syntax tree analysis and side-by-side diffs.
+* [SecureOnboard](https://github.com/raorupesh/SecureOnboard): A demonstration of object-level authorization in onboarding workflows.
+* [SpendMate](https://github.com/raorupesh/SpendMate): A Flutter bill splitter that queues offline edits and syncs when connectivity returns.
+* [Mean](https://github.com/raorupesh/Mean_Blogging_Platform): A Next.js blogging platform with PostgreSQL and transactional email.
+* [Customer churn prediction](https://github.com/raorupesh/Ecommerce-Predective-Analysis): Comparing random forests and neural networks for e-commerce retention.
 
-Builds a causal service graph from per-service latency, error-rate, and throughput time series using
-Granger causality (Bonferroni-corrected), flags anomalies with an Isolation Forest, and walks the graph
-back to rank the likely root cause. FastAPI backend + React/D3 dashboard with incident replay.
-Runs end-to-end on synthetic traces with a planted cascading failure, which it correctly identifies.
+</details>
 
-`Python` `FastAPI` `statsmodels` `networkx` `scikit-learn` `React 19` `TypeScript` `D3.js`
-[GitHub →](https://github.com/raorupesh/Causeway)
+## Get in touch
 
----
-
-### 🩺 PyAudit: Python Code-Health CLI
-<sub>Aug 2026</sub>
-
-One command (`pyaudit scan <path>`) runs six audits (complexity, static analysis, dead code, security,
-dependency CVEs, test coverage) and rolls them into a weighted health score with terminal/HTML/JSON reports,
-a CI quality gate (`--ci --min-score`), and before/after regression comparison. Built with Claude Code as an AI coding agent.
-
-`Python` `Typer` `pylint` `bandit` `pip-audit` `radon` `coverage.py` `Jinja2`
-[GitHub →](https://github.com/raorupesh/PyAudit)
-
----
-
-### 🔒 SecureOnboard Demo: IDOR / OWASP AppSec
-<sub>Nov 2025</sub>
-
-Deliberately vulnerable app (MODE=vulnerable) paired with a patched version (MODE=patched).
-Demonstrates broken object-level authorization (OWASP A01) end-to-end: exploit, impact, and fix.
-
-`Express.js` `React` `RBAC` `OWASP Top 10` `JWT`
-[GitHub →](https://github.com/raorupesh/SecureOnboard)
-
----
-
-### 🧠 EchoJournal: AI Mood Tracking SaaS
-<sub>Apr 2025</sub>
-
-Full-stack journaling platform with a **fine-tuned OpenAI Azure model** for emotional classification.
-The "Memories" feature reframes past entries as success stories using prompt engineering + model output handling.
-
-`Angular` `Node.js` `MongoDB` `Azure App Service` `OpenAI Azure (fine-tuned)` `Google SSO`
-[GitHub →](https://github.com/raorupesh/EchoJournal-Mood-Booster)
-
----
-
-### More projects
-
-| When | Project | What it is | Stack |
-|---|---|---|---|
-| Feb 2026 | [Remorph](https://github.com/raorupesh/Remorph) | AST-aware AI refactoring CLI with side-by-side diffs and a pre-commit hook, 9 languages | Node.js, Gemini API |
-| Apr 2025 | [Mean](https://github.com/raorupesh/Mean_Blogging_Platform) | Medium-style blogging platform: JWT auth (HTTP-only cookies), Swagger docs, transactional email, call scheduling | Next.js 14, TypeScript, PostgreSQL, Drizzle ORM |
-| Feb 2025 | [SpendMate](https://github.com/raorupesh/SpendMate) | Offline-first bill-splitting app that queues changes locally and syncs when back online | Flutter, Dart, Firebase |
-| Jan 2025 | [Churn Prediction](https://github.com/raorupesh/Ecommerce-Predective-Analysis) | E-commerce churn model: Random Forest (94.2% accuracy), neural network (ROC AUC 0.971), Mean Shift segmentation | Python, scikit-learn |
-
----
-
-## Engineering Interests
-
-- Distributed Systems & Event-Driven Architecture
-- Cloud-Native Infrastructure & Platform Engineering
-- API Design & Developer Experience
-- Performance Engineering & Observability
-- AI Applications in Production Systems
-- Scalability & Reliability Engineering
-
----
-
-## Open Source & Research
-
-- Published research paper: *Smart Parking System using Machine Learning and Internet of Things*
-- Contributing to .NET and cloud tooling ecosystem
-
----
+I'm interested in backend, cloud and full-stack engineering roles in the US. Reach me at [rupesh.inquiries@gmail.com](mailto:rupesh.inquiries@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/raorupeshwar).
