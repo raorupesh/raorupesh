@@ -56,7 +56,7 @@ I built a flash sale simulator in .NET with PostgreSQL and Redis to test retries
 <p align="center">
   <a href="https://github.com/raorupesh/CodeScope"><img src="assets/codescope-card.svg" width="32%" alt="CodeScope: Jump to a definition (C++20)"></a>
   <a href="https://github.com/raorupesh/PyAudit"><img src="assets/pyaudit-card.svg" width="32%" alt="PyAudit: Run six code checks (Python)"></a>
-  <a href="https://github.com/raorupesh/Portfolio"><img src="assets/portfolio-card.svg" width="32%" alt="Portfolio: Explore the site code (React + TypeScript)"></a>
+  <a href="https://github.com/raorupesh/Causeway"><img src="assets/causeway-card.svg" width="32%" alt="Causeway: Trace an incident (Python + React)"></a>
 </p>
 
 <details>
