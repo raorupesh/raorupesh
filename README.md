@@ -1,11 +1,11 @@
 <p align="center">
-  <img width="100%" src="assets/header.svg" alt="Rupeshwar Rao · Backend systems and developer tools · Open to US roles. 500K+ daily transactions, 40% lower API latency and 6+ hours saved weekly on reporting.">
+  <img width="100%" src="assets/header.svg" alt="Rupeshwar Rao · Backend systems and developer tools. 500K+ daily transactions, 40% lower API latency and 6+ hours saved weekly on reporting.">
 </p>
 <p align="center">
-  <a href="https://rupeshwar.com"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://rupeshwar.com/Rupeshwar-Rao-Resume.pdf"><strong>Résumé ↓</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/raorupeshwar">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:rupesh.inquiries@gmail.com">Email</a>
+  <a href="https://rupeshwar.com"><img src="assets/portfolio.svg" width="22%" alt="Portfolio"></a>
+  <a href="https://rupeshwar.com/Rupeshwar-Rao-Resume.pdf"><img src="assets/resume.svg" width="22%" alt="Résumé"></a>
+  <a href="https://www.linkedin.com/in/raorupeshwar"><img src="assets/linkedin.svg" width="22%" alt="LinkedIn"></a>
+  <a href="mailto:rupesh.inquiries@gmail.com"><img src="assets/email.svg" width="22%" alt="Email"></a>
 </p>
 
 I built microservices at **ZS Associates** and automated reporting at **Seattle University**. Now I build tools that help engineers see what happens when systems fail.
@@ -51,11 +51,13 @@ I built a flash sale simulator in .NET with PostgreSQL and Redis to test retries
 </tr>
 </table>
 
-## Inside my toolbox
+## Explore the code
 
-**[CodeScope](https://github.com/raorupesh/CodeScope)** · Search C++ code with a trigram index and jump to definitions.<br>
-**[PyAudit](https://github.com/raorupesh/PyAudit)** · Turn six Python checks into [one visual report](https://github.com/raorupesh/PyAudit/blob/main/docs/images/screenshots/html-report.png).<br>
-**[Portfolio](https://github.com/raorupesh/Portfolio)** · Explore the React and TypeScript behind [rupeshwar.com](https://rupeshwar.com).
+<p align="center">
+  <a href="https://github.com/raorupesh/CodeScope"><img src="assets/codescope-card.svg" width="32%" alt="CodeScope: Jump to a definition (C++20)"></a>
+  <a href="https://github.com/raorupesh/PyAudit"><img src="assets/pyaudit-card.svg" width="32%" alt="PyAudit: Run six code checks (Python)"></a>
+  <a href="https://github.com/raorupesh/Portfolio"><img src="assets/portfolio-card.svg" width="32%" alt="Portfolio: Explore the site code (React + TypeScript)"></a>
+</p>
 
 <details>
 <summary><strong>More projects in applied AI, security and mobile development</strong></summary>
