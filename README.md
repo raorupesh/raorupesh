@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <a href="https://rupeshwar.com"><img src="assets/portfolio.svg" width="22%" alt="Portfolio"></a>
-  <a href="https://rupeshwar.com/Rupeshwar-Rao-Resume.pdf"><img src="assets/resume.svg" width="22%" alt="Résumé"></a>
+  <a href="https://rupeshwar.com/Rupeshwar-Rao-Resume.pdf"><img src="assets/resume.svg" width="22%" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/raorupeshwar"><img src="assets/linkedin.svg" width="22%" alt="LinkedIn"></a>
   <a href="mailto:rupesh.inquiries@gmail.com"><img src="assets/email.svg" width="22%" alt="Email"></a>
 </p>
