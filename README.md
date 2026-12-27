@@ -69,4 +69,6 @@ I built a flash sale simulator in .NET with PostgreSQL and Redis to test retries
 * [Mean](https://github.com/raorupesh/Mean_Blogging_Platform): A Next.js blogging platform with PostgreSQL and transactional email.
 * [Customer churn prediction](https://github.com/raorupesh/Ecommerce-Predective-Analysis): Comparing random forests and neural networks for e-commerce retention.
 
+[Profile design and maintenance](ENGINEERING.md) · [MIT for my contributions](LICENSE)
+
 </details>
