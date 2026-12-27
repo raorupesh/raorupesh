@@ -12,9 +12,9 @@ I built microservices at **ZS Associates** and automated reporting at **Seattle 
 
 ## One database slows down. Which service breaks next?
 
-[![Causeway incident replay showing a database pool failure spreading across services](assets/incident.gif)](https://github.com/raorupesh/Causeway)
+[![Causeway incident replay showing a database pool failure spreading across services](assets/incident.gif)](https://rupeshwar.com/causeway/)
 
-**[Causeway](https://github.com/raorupesh/Causeway)** turns OpenTelemetry traces into a map of the incident. Follow the cascade above, then [see how I rank likely causes](https://github.com/raorupesh/Causeway/blob/main/ARCHITECTURE.md).
+**[Causeway](https://github.com/raorupesh/Causeway)** turns OpenTelemetry traces into a map of the incident. [Replay the incident](https://rupeshwar.com/causeway/), then [see how I rank likely causes](https://github.com/raorupesh/Causeway/blob/main/ARCHITECTURE.md).
 
 <table>
 <tr>
@@ -43,7 +43,7 @@ My Go gateway keeps slow and failed traces, redacts sensitive fields and pushes 
 
 I built a flash sale simulator in .NET with PostgreSQL and Redis to test retries, worker failures and AI spending limits.
 
-[Explore the recovery drills ↗](https://github.com/raorupesh/Dropline/blob/main/docs/RESILIENCE.md)
+[▶ Try checkout](https://rupeshwar.com/dropline/) · [Recovery drills ↗](https://github.com/raorupesh/Dropline/blob/main/docs/RESILIENCE.md)
 
 [![Dropline verification](https://github.com/raorupesh/Dropline/actions/workflows/verify.yml/badge.svg)](https://github.com/raorupesh/Dropline/actions/workflows/verify.yml)
 
@@ -52,6 +52,8 @@ I built a flash sale simulator in .NET with PostgreSQL and Redis to test retries
 </table>
 
 ## Explore the code
+
+[Search C++ files](https://rupeshwar.com/codescope/) · [Compare Python reports](https://rupeshwar.com/pyaudit/) · [Replay an outage](https://rupeshwar.com/causeway/)
 
 <p align="center">
   <a href="https://github.com/raorupesh/CodeScope"><img src="assets/codescope-card.svg" width="32%" alt="CodeScope: Jump to a definition (C++20)"></a>
