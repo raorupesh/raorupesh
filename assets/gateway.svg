@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 292">
+<rect width="520" height="292" rx="14" fill="#0b1829"/>
+<g font-family="monospace" fill="#d4e5fa" font-size="15">
+<text x="24" y="36" fill="#69e9d1">●  TOLLGATE  /  TRACE SAMPLING</text>
+<path d="M24 55H496" stroke="#2d4865"/>
+<g stroke-width="3" fill="none">
+<path stroke="#fa968b" d="M30 99H193L233 129H475"/>
+<path stroke="#ffc56f" d="M30 161H475"/>
+<path stroke="#839bb1" stroke-dasharray="6 6" d="M30 223H193L233 193H475"/>
+</g>
+<text x="30" y="88">error</text><text x="30" y="150">slow</text><text x="30" y="212">routine</text>
+<rect x="211" y="88" width="118" height="145" rx="12" fill="#143749" stroke="#69e9d1"/>
+<path d="M245 126H295L276 147V161L264 167V147Z" fill="#69e9d1"/>
+<text x="270" y="198" text-anchor="middle">sampler</text>
+<text x="410" y="117">keep</text><text x="410" y="151">keep</text><text x="410" y="219">sample</text>
+<text x="26" y="269" fill="#69e9d1">▶  PLAY DEMO   01:30</text>
+</g></svg>

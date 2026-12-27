@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-labelledby="title">
+<title id="title">Rupeshwar Rao · Backend systems and developer tools · Open to US roles</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0a1427"/><stop offset="1" stop-color="#102945"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#80b9e3" opacity=".19"/></pattern>
+<path id="a" d="M570 61H630C693 61 674 131 745 131H815C873 131 860 49 927 49H1010"/>
+<path id="b" d="M570 131H1010"/>
+<path id="c" d="M570 200H640C696 200 685 131 745 131H815C877 131 855 202 925 202H1010"/>
+<style>
+text{font-family:Arial,sans-serif;fill:#f5faff}
+.label{font: bold 15px monospace;letter-spacing:2px;fill:#67ead4}
+.sub{font-size:18px;fill:#bed0e6}
+.flow{stroke-dasharray:16 430;animation:travel 4s linear infinite}
+@keyframes travel{to{stroke-dashoffset:-446}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+</defs>
+<rect width="1000" height="320" rx="20" fill="url(#bg)"/>
+<rect x="542" width="452" height="223" fill="url(#dots)"/>
+<circle cx="49" cy="47" r="6" fill="#67ead4"/><text x="68" y="52" class="label">OPEN TO US ROLES</text>
+<text x="40" y="127" font-size="61" font-weight="700" letter-spacing="-2">Rupeshwar Rao</text>
+<text x="43" y="172" font-size="24" fill="#deeeff">Backend systems &amp; developer tools</text>
+<g fill="none" stroke-linecap="round">
+<g stroke="#386389" stroke-width="3"><use href="#a"/><use href="#b"/><use href="#c"/></g>
+<g stroke-width="5"><use href="#a" class="flow" stroke="#68edda"/><use href="#b" class="flow" stroke="#89baff" style="animation-duration:3s"/><use href="#c" class="flow" stroke="#c4a6ff" style="animation-delay:-2s"/></g>
+<g stroke-width="3" fill="#102039"><circle cx="607" cy="61" r="9" stroke="#68edda"/><circle cx="607" cy="131" r="9" stroke="#89baff"/><circle cx="607" cy="200" r="9" stroke="#c4a6ff"/><circle cx="780" cy="131" r="32" stroke="#68edda"/><circle cx="780" cy="131" r="15" stroke="#68edda" fill="#68edda"/></g>
+</g>
+<path d="M42 227H958" stroke="#36506b"/>
+<g font-size="29" font-weight="bold"><text x="42" y="271">500K+</text><text x="362" y="271">40%</text><text x="674" y="271">6+ hours</text></g>
+<g class="sub"><text x="42" y="298">daily transactions</text><text x="362" y="298">lower API latency</text><text x="674" y="298">saved weekly on reporting</text></g>
+</svg>

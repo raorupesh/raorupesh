@@ -1,44 +1,61 @@
-<h1 align="center">Rupeshwar Rao</h1>
 <p align="center">
-  <strong>Software Engineer · Backend systems, observability and developer tools</strong><br>
-  3+ years of experience · Open to full-time roles in the United States
+  <img width="100%" src="assets/header.svg" alt="Rupeshwar Rao · Backend systems and developer tools · Open to US roles. 500K+ daily transactions, 40% lower API latency and 6+ hours saved weekly on reporting.">
 </p>
 <p align="center">
-  <a href="https://rupeshwar.com"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://rupeshwar.com/Rupeshwar-Rao-Resume.pdf"><strong>Résumé</strong></a> &nbsp; · &nbsp;
+  <a href="https://rupeshwar.com"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://rupeshwar.com/Rupeshwar-Rao-Resume.pdf"><strong>Résumé ↓</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/raorupeshwar">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:rupesh.inquiries@gmail.com">Email</a>
 </p>
 
-At **ZS Associates**, I built microservices supporting **500,000+ daily transactions** and reduced API latency by **40%**. At **Seattle University Events**, I built dashboards that saved the team **6+ hours of manual reporting each week**.
+I built microservices at **ZS Associates** and automated reporting at **Seattle University**. Now I build tools that help engineers see what happens when systems fail.
 
-My favorite engineering problems start with a failure. What happens when a trace backend slows down, a checkout request arrives twice, or one failing service sets off alarms across an entire system?
+## One database slows down. Which service breaks next?
 
-## Featured systems
+[![Causeway incident replay showing a database pool failure spreading across services](assets/incident.gif)](https://github.com/raorupesh/Causeway)
 
-### [Tollgate](https://github.com/raorupesh/tollgate) · What should survive a traffic spike?
+**[Causeway](https://github.com/raorupesh/Causeway)** turns OpenTelemetry traces into a map of the incident. Follow the cascade above, then [see how I rank likely causes](https://github.com/raorupesh/Causeway/blob/main/ARCHITECTURE.md).
 
-I built a Go gateway that receives OpenTelemetry traces over gRPC and HTTP. When the destination slows down, a bounded queue limits memory use and the gateway signals senders to back off. It redacts sensitive fields and keeps slow and failed traces while sampling routine traffic.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[Watch the 90-second demo](https://rupeshwar.com/tollgate/)** · [Read the engineering case study](https://github.com/raorupesh/tollgate/blob/main/portfolio/Tollgate-Case-Study.md)
+### [Tollgate](https://github.com/raorupesh/tollgate)
 
-### [Dropline](https://github.com/raorupesh/Dropline) · Can a retry settle the same order twice?
+**Which traces survive a traffic spike?**
 
-I built a flash sale simulator with .NET 10, PostgreSQL and Redis. I tested duplicate settlement, queue ordering and recovery after a worker stops. When a shopper delegates a purchase to an AI agent, the server checks spending limits and approval rules before allowing checkout.
+[![Tollgate interactive demo](assets/gateway.svg)](https://rupeshwar.com/tollgate/)
 
-[Explore the storefront](https://github.com/raorupesh/Dropline/blob/main/docs/STOREFRONT.md) · [Review recovery drills](https://github.com/raorupesh/Dropline/blob/main/docs/RESILIENCE.md) · [See the agent security tests](https://github.com/raorupesh/Dropline/blob/main/docs/THREAT_MODEL.md)
+My Go gateway keeps slow and failed traces, redacts sensitive fields and pushes back when the backend stalls.
 
-### [Causeway](https://github.com/raorupesh/Causeway) · Which service should I investigate first?
+[▶ Watch the 90-second demo](https://rupeshwar.com/tollgate/)
 
-Causeway turns OpenTelemetry traces into timelines of latency, errors and throughput. I used Granger causality to rank likely starting points for an incident and built a React and D3 dashboard to replay how failures spread.
+[![Tollgate build](https://github.com/raorupesh/tollgate/actions/workflows/ci.yml/badge.svg)](https://github.com/raorupesh/tollgate/actions/workflows/ci.yml)
 
-[Watch an incident replay](https://github.com/raorupesh/Causeway/blob/main/docs/screens/replay.gif) · [Explore the scoring model](https://github.com/raorupesh/Causeway/blob/main/ARCHITECTURE.md)
+</td>
+<td width="50%" valign="top">
 
-## Developer tools and web engineering
+### [Dropline](https://github.com/raorupesh/Dropline)
 
-* **[CodeScope](https://github.com/raorupesh/CodeScope) · C++20**: I built a trigram index to narrow searches before checking exact matches. The server reindexes changed files and lets you jump from a search result to a C or C++ definition.
-* **[PyAudit](https://github.com/raorupesh/PyAudit) · Python**: One scan combines complexity, static analysis, dead code, security, dependencies and coverage into a [prioritized report](https://github.com/raorupesh/PyAudit/blob/main/docs/images/screenshots/html-report.png). Run it in a terminal or browser.
-* **[Portfolio](https://github.com/raorupesh/Portfolio) · React and TypeScript**: I built [rupeshwar.com](https://rupeshwar.com) with lazy loading, self-hosted fonts, keyboard navigation and reduced motion support. It runs on Cloudflare Pages.
+**What if checkout runs twice?**
+
+[![Dropline flash sale storefront](https://raw.githubusercontent.com/raorupesh/Dropline/main/docs/assets/storefront.png)](https://github.com/raorupesh/Dropline/blob/main/docs/STOREFRONT.md)
+
+I built a flash sale simulator in .NET with PostgreSQL and Redis to test retries, worker failures and AI spending limits.
+
+[Explore the recovery drills ↗](https://github.com/raorupesh/Dropline/blob/main/docs/RESILIENCE.md)
+
+[![Dropline verification](https://github.com/raorupesh/Dropline/actions/workflows/verify.yml/badge.svg)](https://github.com/raorupesh/Dropline/actions/workflows/verify.yml)
+
+</td>
+</tr>
+</table>
+
+## Inside my toolbox
+
+**[CodeScope](https://github.com/raorupesh/CodeScope)** · Search C++ code with a trigram index and jump to definitions.<br>
+**[PyAudit](https://github.com/raorupesh/PyAudit)** · Turn six Python checks into [one visual report](https://github.com/raorupesh/PyAudit/blob/main/docs/images/screenshots/html-report.png).<br>
+**[Portfolio](https://github.com/raorupesh/Portfolio)** · Explore the React and TypeScript behind [rupeshwar.com](https://rupeshwar.com).
 
 <details>
 <summary><strong>More projects in applied AI, security and mobile development</strong></summary>
@@ -51,7 +68,3 @@ Causeway turns OpenTelemetry traces into timelines of latency, errors and throug
 * [Customer churn prediction](https://github.com/raorupesh/Ecommerce-Predective-Analysis): Comparing random forests and neural networks for e-commerce retention.
 
 </details>
-
-## Get in touch
-
-I'm interested in backend, cloud and full-stack engineering roles in the US. Reach me at [rupesh.inquiries@gmail.com](mailto:rupesh.inquiries@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/raorupeshwar).
